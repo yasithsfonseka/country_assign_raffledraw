@@ -1,0 +1,231 @@
+{
+  "assignments": {
+    "1": {
+      "country": "India",
+      "lockedAt": 1773142577101,
+      "selectedAt": 1773142577101
+    },
+    "2": {
+      "country": "India",
+      "lockedAt": 1773142580085,
+      "selectedAt": 1773142580085
+    },
+    "3": {
+      "country": "Indonesia",
+      "lockedAt": 1773142582418,
+      "selectedAt": 1773142582418
+    },
+    "4": {
+      "country": "Pakistan",
+      "lockedAt": 1773142584770,
+      "selectedAt": 1773142584770
+    },
+    "5": {
+      "country": "Malaysia",
+      "lockedAt": 1773142587002,
+      "selectedAt": 1773142587002
+    },
+    "6": {
+      "country": "Indonesia",
+      "lockedAt": 1773142588903,
+      "selectedAt": 1773142588903
+    },
+    "7": {
+      "country": "Indonesia",
+      "lockedAt": 1773142590717,
+      "selectedAt": 1773142590717
+    },
+    "8": {
+      "country": "India",
+      "lockedAt": 1773142592536,
+      "selectedAt": 1773142592536
+    },
+    "9": {
+      "country": "India",
+      "lockedAt": 1773142594451,
+      "selectedAt": 1773142594451
+    },
+    "10": {
+      "country": "Pakistan",
+      "lockedAt": 1773142596386,
+      "selectedAt": 1773142596386
+    },
+    "11": {
+      "country": "India",
+      "lockedAt": 1773142604817,
+      "selectedAt": 1773142604817
+    },
+    "12": {
+      "country": "Pakistan",
+      "lockedAt": 1773142606667,
+      "selectedAt": 1773142606667
+    },
+    "13": {
+      "country": "Indonesia",
+      "lockedAt": 1773142608784,
+      "selectedAt": 1773142608784
+    },
+    "14": {
+      "country": "Pakistan",
+      "lockedAt": 1773142610784,
+      "selectedAt": 1773142610784
+    },
+    "15": {
+      "country": "Malaysia",
+      "lockedAt": 1773142612833,
+      "selectedAt": 1773142612833
+    },
+    "16": {
+      "country": "India",
+      "lockedAt": 1773142614868,
+      "selectedAt": 1773142614868
+    },
+    "17": {
+      "country": "India",
+      "lockedAt": 1773142616801,
+      "selectedAt": 1773142616801
+    },
+    "18": {
+      "country": "Malaysia",
+      "lockedAt": 1773142618717,
+      "selectedAt": 1773142618717
+    },
+    "19": {
+      "country": "Pakistan",
+      "lockedAt": 1773142620833,
+      "selectedAt": 1773142620833
+    },
+    "20": {
+      "country": "Malaysia",
+      "lockedAt": 1773142623017,
+      "selectedAt": 1773142623017
+    },
+    "21": {
+      "country": "India",
+      "lockedAt": 1773142626967,
+      "selectedAt": 1773142626967
+    },
+    "22": {
+      "country": "Malaysia",
+      "lockedAt": 1773142629153,
+      "selectedAt": 1773142629153
+    },
+    "23": {
+      "country": "Malaysia",
+      "lockedAt": 1773142631501,
+      "selectedAt": 1773142631501
+    },
+    "24": {
+      "country": "Pakistan",
+      "lockedAt": 1773142633984,
+      "selectedAt": 1773142633984
+    },
+    "25": {
+      "country": "Indonesia",
+      "lockedAt": 1773142636551,
+      "selectedAt": 1773142636551
+    },
+    "26": {
+      "country": "India",
+      "lockedAt": 1773142639034,
+      "selectedAt": 1773142639034
+    },
+    "27": {
+      "country": "Malaysia",
+      "lockedAt": 1773142641383,
+      "selectedAt": 1773142641383
+    },
+    "28": {
+      "country": "Indonesia",
+      "lockedAt": 1773142643483,
+      "selectedAt": 1773142643483
+    },
+    "29": {
+      "country": "Malaysia",
+      "lockedAt": 1773142647501,
+      "selectedAt": 1773142647501
+    },
+    "30": {
+      "country": "Indonesia",
+      "lockedAt": 1773142649732,
+      "selectedAt": 1773142649732
+    },
+    "31": {
+      "country": "Malaysia",
+      "lockedAt": 1773142651984,
+      "selectedAt": 1773142651984
+    },
+    "32": {
+      "country": "Indonesia",
+      "lockedAt": 1773142654486,
+      "selectedAt": 1773142654486
+    },
+    "33": {
+      "country": "Pakistan",
+      "lockedAt": 1773142661816,
+      "selectedAt": 1773142661816
+    },
+    "34": {
+      "country": "Malaysia",
+      "lockedAt": 1773142664301,
+      "selectedAt": 1773142664301
+    },
+    "35": {
+      "country": "India",
+      "lockedAt": 1773142666634,
+      "selectedAt": 1773142666634
+    },
+    "36": {
+      "country": "Indonesia",
+      "lockedAt": 1773142673035,
+      "selectedAt": 1773142673035
+    },
+    "37": {
+      "country": "Pakistan",
+      "lockedAt": 1773142675417,
+      "selectedAt": 1773142675417
+    },
+    "38": {
+      "country": "Malaysia",
+      "lockedAt": 1773142677551,
+      "selectedAt": 1773142677551
+    },
+    "39": {
+      "country": "Pakistan",
+      "lockedAt": 1773142679883,
+      "selectedAt": 1773142679883
+    },
+    "40": {
+      "country": "Pakistan",
+      "lockedAt": 1773142682252,
+      "selectedAt": 1773142682252
+    },
+    "41": {
+      "country": "Indonesia",
+      "lockedAt": 1773142684851,
+      "selectedAt": 1773142684851
+    },
+    "42": {
+      "country": "Indonesia",
+      "lockedAt": 1773142693600,
+      "selectedAt": 1773142693600
+    },
+    "43": {
+      "country": "India",
+      "lockedAt": 1773142696016,
+      "selectedAt": 1773142696016
+    },
+    "44": {
+      "country": "",
+      "lockedAt": null,
+      "selectedAt": null
+    }
+  },
+  "countryLimits": {
+    "Pakistan": 10,
+    "India": 11,
+    "Indonesia": 11,
+    "Malaysia": 11
+  },
+  "lastUpdated": 1773142696018
+}
